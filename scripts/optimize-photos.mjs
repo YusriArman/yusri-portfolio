@@ -33,7 +33,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const originalsDir = path.join(root, 'photo-originals')
 const imagesDir = path.join(root, 'public', 'images')
 const IMAGE_TYPES = new Set(['.jpg', '.jpeg', '.png', '.webp', '.avif', '.tif', '.tiff', '.heic', '.heif'])
-const JPEG_QUALITY = 82
+const JPEG_QUALITY = 75
 
 let tempDir = null
 const results = []

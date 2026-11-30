@@ -32,7 +32,7 @@ export const projects: Project[] = [
     ],
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Vercel'],
     image: {
-      src: '/images/projects/elysium/elysium-logo.png',
+      src: '/images/projects/elysium/elysium-logo.webp',
       alt: 'Elysium: Orientation Party 2026 logo',
       fit: 'contain',
       background: '#0a1517',

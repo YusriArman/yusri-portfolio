@@ -8,3 +8,6 @@ photo-originals/**
 !photo-originals/**/
 !photo-originals/**/.gitkeep
 !photo-originals/README.md
+
+# TypeScript build cache
+*.tsbuildinfo
